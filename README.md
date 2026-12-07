@@ -318,3 +318,5 @@ Tes dijalankan melalui `OrderServiceTest` dan `CrudServiceTest` dengan assertion
 | BB-10 | Hapus pelanggan ber-riwayat | Hapus pelanggan yang memiliki order | Penghapusan ditolak berdasarkan ID pelanggan | PASS |
 | BB-11 | Lindungi koleksi order | Coba mengosongkan hasil `getOrders()` | Operasi koleksi ditolak; daftar order service tetap utuh | PASS |
 | BB-12 | CRUD tanpa riwayat | Tambah SKU duplikat, lalu hapus produk/pelanggan yang tidak dipakai | SKU duplikat ditolak; data tanpa riwayat dapat dihapus | PASS |
+#   M a n a g e M e r c h  
+ 
